@@ -1,3 +1,4 @@
+
 # 🌐 Web Technologies Lab
 
 ![Web Technologies](https://img.shields.io/badge/Web%20Technologies-Lab-blue?style=for-the-badge&logo=html5&logoColor=white)
@@ -10,14 +11,43 @@
 
 ## 👨‍💻 Student Details
 
-| Detail | Information |
-|:---|:---|
-| **Name** | Anubhav |
-| **Registration Number** | 24BCE7788 |
-| **University** | VIT-AP University |
-| **Branch** | B.Tech – Computer Science and Engineering |
-| **Subject** | Web Technologies |
-| **Semester** | Winter Semester 2026-27 |
+<table>
+  <tr>
+    <td><b>Detail</b></td>
+    <td><b>Information</b></td>
+    <td rowspan="7" align="center" valign="middle">
+      <img src="./image.png" width="150" alt="Anubhav Profile Picture">
+      <br>
+      <b>Anubhav</b>
+      <br>
+      <sub>24BCE7788</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Name</b></td>
+    <td>Anubhav</td>
+  </tr>
+  <tr>
+    <td><b>Registration Number</b></td>
+    <td>24BCE7788</td>
+  </tr>
+  <tr>
+    <td><b>University</b></td>
+    <td>VIT-AP University</td>
+  </tr>
+  <tr>
+    <td><b>Branch</b></td>
+    <td>B.Tech – Computer Science and Engineering</td>
+  </tr>
+  <tr>
+    <td><b>Subject</b></td>
+    <td>Web Technologies</td>
+  </tr>
+  <tr>
+    <td><b>Semester</b></td>
+    <td>Winter Semester 2026-27</td>
+  </tr>
+</table>
 
 ---
 
@@ -27,19 +57,42 @@ This repository contains my Web Technologies Lab experiments, source codes, impl
 
 Each lab is organized into separate folders containing the respective HTML, CSS, and image files. This repository also serves as a record of my practical learning and progress in web development.
 
+---
+
 ## 🛠️ Technologies Used
 
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![VS Code](https://skillicons.dev/icons?i=vscode)
-![GitHub](https://skillicons.dev/icons?i=github)
-
-- **HTML5** – Structure and content of web pages.
-- **CSS3** – Styling and layout of web pages.
-- **JavaScript** – Adding interactivity to web applications.
-- **VS Code** – Code editor.
-- **Git & GitHub** – Version control and experiment submission.
+<table>
+  <tr>
+    <td align="center" width="80">
+      <img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5">
+    </td>
+    <td><b>HTML5</b> – Structure and content of web pages.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3">
+    </td>
+    <td><b>CSS3</b> – Styling and layout of web pages.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript">
+    </td>
+    <td><b>JavaScript</b> – Adding interactivity to web applications.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code">
+    </td>
+    <td><b>VS Code</b> – Code editor used for writing and managing code.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub">
+    </td>
+    <td><b>Git & GitHub</b> – Version control and experiment submission.</td>
+  </tr>
+</table>
 
 ---
 
@@ -98,6 +151,8 @@ Each lab is organized into separate folders containing the respective HTML, CSS,
 │   ├── styles.css
 │   ├── image.png
 │   └── image (1).png
+│
+├── image.png
 │
 └── README.md
 ```
@@ -162,6 +217,6 @@ git push origin main
 
 <p align="center">
   ⭐ Learning • Building • Experimenting • Improving ⭐
+  <br><br>
+  Made with ❤️ by Anubhav
 </p>
-
-**Made with ❤️ by Anubhav**
