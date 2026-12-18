@@ -17,7 +17,7 @@
 | **University** | VIT-AP University |
 | **Branch** | B.Tech – Computer Science and Engineering |
 | **Subject** | Web Technologies |
-| **Semester** | Winter Semester 2026-26 |
+| **Semester** | Winter Semester 2026-27 |
 
 ---
 
