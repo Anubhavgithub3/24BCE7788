@@ -1,4 +1,3 @@
-
 # 🌐 Web Technologies Lab
 
 ![Web Technologies](https://img.shields.io/badge/Web%20Technologies-Lab-blue?style=for-the-badge&logo=html5&logoColor=white)
@@ -16,7 +15,7 @@
     <td><b>Detail</b></td>
     <td><b>Information</b></td>
     <td rowspan="7" align="center" valign="middle">
-      <img src="./image.png" width="150" alt="Anubhav Profile Picture">
+      <img src="./image.png" width="140" alt="Anubhav Profile Picture">
       <br>
       <b>Anubhav</b>
       <br>
@@ -55,7 +54,7 @@
 
 This repository contains my Web Technologies Lab experiments, source codes, implementations, and practical assignments.
 
-Each lab is organized into separate folders containing the respective HTML, CSS, and image files. This repository also serves as a record of my practical learning and progress in web development.
+Each lab is divided into question-wise folders to maintain a clean and organized structure. All HTML, CSS, JavaScript, and image files are maintained in their respective folders.
 
 ---
 
@@ -64,31 +63,31 @@ Each lab is organized into separate folders containing the respective HTML, CSS,
 <table>
   <tr>
     <td align="center" width="80">
-      <img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5">
+      <img src="https://skillicons.dev/icons?i=html" width="40" alt="HTML">
     </td>
     <td><b>HTML5</b> – Structure and content of web pages.</td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3">
+      <img src="https://skillicons.dev/icons?i=css" width="40" alt="CSS">
     </td>
     <td><b>CSS3</b> – Styling and layout of web pages.</td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript">
+      <img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript">
     </td>
     <td><b>JavaScript</b> – Adding interactivity to web applications.</td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code">
+      <img src="https://skillicons.dev/icons?i=vscode" width="40" alt="VS Code">
     </td>
     <td><b>VS Code</b> – Code editor used for writing and managing code.</td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub">
+      <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub">
     </td>
     <td><b>Git & GitHub</b> – Version control and experiment submission.</td>
   </tr>
@@ -102,12 +101,34 @@ Each lab is organized into separate folders containing the respective HTML, CSS,
 
 **Objective:** Understanding HTML fundamentals and creating basic web pages and forms.
 
-| Experiment | Description | Concepts Covered |
-|:---:|---|---|
-| 01 | Basic Webpage Layout | Headings, paragraphs, images, ordered lists, unordered lists, hyperlinks and horizontal lines |
-| 02 | Student Information Form | HTML forms, text inputs, email, number, radio buttons, dropdowns, fieldset, legend, submit and reset buttons |
+#### 📌 Question 01 – Basic Webpage Layout
 
-**Files:** `index.html`, `form.html`
+**Description:** Create a basic webpage using HTML elements.
+
+**Concepts Covered:**
+- HTML document structure
+- Headings and paragraphs
+- Images and hyperlinks
+- Ordered and unordered lists
+- Horizontal lines
+
+**Folder:** `Lab_01/Ques_01/`
+
+**Status:** ✅ Completed
+
+#### 📌 Question 02 – Student Information Form
+
+**Description:** Create a student information form using HTML form elements.
+
+**Concepts Covered:**
+- HTML forms
+- Text and email inputs
+- Radio buttons
+- Dropdown lists
+- Fieldset and legend
+- Submit and reset buttons
+
+**Folder:** `Lab_01/Ques_02/`
 
 **Status:** ✅ Completed
 
@@ -115,13 +136,45 @@ Each lab is organized into separate folders containing the respective HTML, CSS,
 
 ### 🔹 Lab 02 – HTML Forms & CSS Styling
 
-**Objective:** Designing attractive and user-friendly forms using HTML and CSS.
+**Objective:** Designing attractive and user-friendly forms using HTML and external CSS.
 
-| Experiment | Description | Concepts Covered |
-|:---:|---|---|
-| 01 | Login Form Design | Google Fonts, Font Awesome icons, username, password and social media icons |
-| 02 | Form Using External CSS | External CSS, div elements, form alignment, styling and layout |
-| 03 | Create Account Form | Text fields, email, password, radio buttons, checkboxes, dropdowns, range input, file upload and textarea |
+#### 📌 Question 01 – Login Form Design
+
+**Description:** Design a login form with a modern user interface.
+
+**Concepts Covered:**
+- HTML form elements
+- Username and password fields
+- CSS styling
+- Google Fonts
+- Font Awesome icons
+- Form layout and alignment
+
+**Files:** `index.html`, `style.css`, `image.png`
+
+**Folder:** `Lab_02/Ques_01/`
+
+**Status:** ✅ Completed
+
+#### 📌 Question 02 – Account / Registration Form
+
+**Description:** Create a registration form using HTML and CSS.
+
+**Concepts Covered:**
+- Text and email inputs
+- Password fields
+- Radio buttons and checkboxes
+- Dropdown menus
+- Range input
+- File upload
+- Textarea
+- External CSS styling
+
+**Files:** `index (1).html`, `styles.css`, `image (1).png`
+
+**Folder:** `Lab_02/Ques_02/`
+
+**Status:** ✅ Completed
 
 **Resources Used:**
 
@@ -129,52 +182,62 @@ Each lab is organized into separate folders containing the respective HTML, CSS,
 - [Font Awesome](https://fontawesome.com/v4/icons/)
 - [UIverse](https://uiverse.io/)
 
-**Status:** ✅ Completed
-
 ---
 
 ## 📁 Repository Structure
 
 ```text
+
 24BCE7788/
 │
+├── .git/
+│
 ├── Lab_01/
-│   ├── form.html
-│   ├── index.html
-│   ├── image.png
-│   └── image (1).png
+│   │
+│   ├── Ques_01/
+│   │   ├── image.png
+│   │   └── index.html
+│   │
+│   └── Ques_02/
+│       ├── form.html
+│       └── image (1).png
 │
 ├── Lab_02/
-│   ├── index.html
-│   ├── index (1).html
-│   ├── style.css
-│   ├── styles.css
-│   ├── image.png
-│   └── image (1).png
-│
-├── image.png
+│   │
+│   ├── Ques_01/
+│   │   ├── image.png
+│   │   ├── index.html
+│   │   └── style.css
+│   │
+│   ├── Ques_02/
+│   │   ├── image (1).png
+│   │   ├── index (1).html
+│   │   └── styles.css
+│   │
+│   └── image.png
 │
 └── README.md
+
 ```
 
 ---
 
 ## 📊 Lab Progress
 
-| Lab | Topic | Status |
-|:---:|---|:---:|
-| 01 | Basic HTML | ✅ Completed |
-| 02 | HTML Forms & CSS Styling | ✅ Completed |
-| 03 | Upcoming Experiments | ⏳ Pending |
-| 04 | Upcoming Experiments | ⏳ Pending |
-| 05 | Upcoming Experiments | ⏳ Pending |
-| 06 | Upcoming Experiments | ⏳ Pending |
-| 07 | Upcoming Experiments | ⏳ Pending |
-| 08 | Upcoming Experiments | ⏳ Pending |
-| 09 | Upcoming Experiments | ⏳ Pending |
-| 10 | Upcoming Experiments | ⏳ Pending |
-| 11 | Upcoming Experiments | ⏳ Pending |
-| 12 | Upcoming Experiments | ⏳ Pending |
+| Lab | Questions | Topic | Status |
+|:---:|:---:|---|:---:|
+| 01 | 02 | Basic HTML | ✅ Completed |
+| 02 | 02 | HTML Forms & CSS Styling | ✅ Completed |
+| 03 | 02 | Upcoming Experiments | ⏳ Pending|
+| 04 | -- | Upcoming Experiments | ⏳ Pending |
+| 05 | -- | Upcoming Experiments | ⏳ Pending |
+| 06 | -- | Upcoming Experiments | ⏳ Pending |
+| 07 | -- | Upcoming Experiments | ⏳ Pending |
+| 08 | -- | Upcoming Experiments | ⏳ Pending |
+| 09 | -- | Upcoming Experiments | ⏳ Pending |
+| 10 | -- | Upcoming Experiments | ⏳ Pending |
+| 11 | -- | Upcoming Experiments | ⏳ Pending |
+| 12 | -- | Upcoming Experiments | ⏳ Pending |
 
 ---
 
@@ -186,23 +249,23 @@ Each lab is organized into separate folders containing the respective HTML, CSS,
    git clone https://github.com/Anubhavgithub3/24BCE7788.git
    ```
 
-2. Open the project folder in VS Code.
+2. Open the repository folder in VS Code.
 
-3. Navigate to the required lab folder.
+3. Navigate to the required Lab and Question folder.
 
-4. Open the respective `.html` file in your browser.
+4. Open the respective HTML file.
 
-5. Alternatively, use the **Live Server** extension in VS Code.
+5. Run it using a browser or the **Live Server** extension.
 
 ---
 
 ## 🔄 GitHub Workflow
 
-Every completed lab experiment is pushed to GitHub to maintain a record of practical work.
+Every completed question and lab experiment is pushed to GitHub to maintain a record of practical work.
 
 ```bash
 git add .
-git commit -m "Completed Lab 02"
+git commit -m "Completed Lab Experiment."
 git push origin main
 ```
 
