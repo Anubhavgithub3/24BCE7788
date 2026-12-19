@@ -184,10 +184,76 @@ Each lab is divided into question-wise folders to maintain a clean and organized
 
 ---
 
+### 🔹 Lab 03 – Advanced CSS and Basic JavaScript
+
+**Objective:** Understanding advanced CSS properties, transitions, animations, and JavaScript DOM manipulation to create interactive web interfaces.
+
+#### 📌 Question 01 – Expandable Image Gallery
+
+**Description:** Create an interactive image gallery containing multiple image panels. Initially, one image panel is active and expanded. When the user clicks another small image panel, it expands while the previously active panel becomes smaller.
+
+**Concepts Covered:**
+- HTML container and panel structure
+- CSS Flexbox
+- Background images and positioning
+- CSS transitions and animations
+- Border radius and panel styling
+- Active and inactive CSS classes
+- JavaScript DOM manipulation
+- `querySelectorAll()`
+- `addEventListener()`
+- `classList.add()` and `classList.remove()`
+- Click events
+
+**Files:**
+- `index1.html`
+- `style.css`
+- `script.js`
+- `image1.jpg`
+- `image2.jpg`
+- `image3.jpg`
+- `image4.jpg`
+- `image5.jpg`
+
+**Folder:** `Lab_03/Ques_01/`
+
+**Status:** ✅ Completed
+
+#### 📌 Question 02 – Skeleton Loading Animation
+
+**Description:** Create a content card with a skeleton loading effect. Before the actual content appears, animated placeholder elements are displayed. After a short delay, the actual image, title, description, author information, and date are loaded dynamically.
+
+**Concepts Covered:**
+- HTML card structure
+- CSS Flexbox
+- CSS gradients
+- CSS keyframe animations
+- Skeleton loading UI
+- Animated background effects
+- DOM manipulation
+- `getElementById()`
+- `querySelectorAll()`
+- `setTimeout()`
+- `innerHTML`
+- Dynamic class removal
+- Loading placeholders and content rendering
+
+**Files:**
+- `index.html`
+- `style.css`
+- `script.js`
+- `image1.jpg`
+- `profile.jpeg`
+
+**Folder:** `Lab_03/Ques_02/`
+
+**Status:** ✅ Completed
+
+---
+
 ## 📁 Repository Structure
 
 ```text
-
 24BCE7788/
 │
 ├── .git/
@@ -216,8 +282,28 @@ Each lab is divided into question-wise folders to maintain a clean and organized
 │   │
 │   └── image.png
 │
+├── Lab_03/
+│   │
+│   ├── Ques_01/
+│   │   ├── image1.jpg
+│   │   ├── image2.jpg
+│   │   ├── image3.jpg
+│   │   ├── image4.jpg
+│   │   ├── image5.jpg
+│   │   ├── index1.html
+│   │   ├── script.js
+│   │   └── style.css
+│   │
+│   └── Ques_02/
+│       ├── image1.jpg
+│       ├── index.html
+│       ├── profile.jpeg
+│       ├── script.js
+│       └── style.css
+│
+├── image.png
+│
 └── README.md
-
 ```
 
 ---
@@ -228,7 +314,7 @@ Each lab is divided into question-wise folders to maintain a clean and organized
 |:---:|:---:|---|:---:|
 | 01 | 02 | Basic HTML | ✅ Completed |
 | 02 | 02 | HTML Forms & CSS Styling | ✅ Completed |
-| 03 | 02 | Upcoming Experiments | ⏳ Pending|
+| 03 | 02 | Advanced CSS and Basic JavaScript | ✅ Completed |
 | 04 | -- | Upcoming Experiments | ⏳ Pending |
 | 05 | -- | Upcoming Experiments | ⏳ Pending |
 | 06 | -- | Upcoming Experiments | ⏳ Pending |
